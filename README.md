@@ -4,3 +4,5 @@
 
 - Дизайн: Figma.
 - Стек: HTML5, CSS3, Vanilla JavaScript.
+
+**Демонстрация:** [Открыть сайт](https://vonofficial.github.io/C7-Landing/)
